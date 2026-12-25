@@ -99,7 +99,7 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@Kostya4480) <!-- EDIT: свой ник -->
+[![Telegram](https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FastKeyHubSupport) <!-- EDIT: свой ник -->
 [![FastKeyHub](https://img.shields.io/badge/FastKeyHub-сайт-8B5CF6?style=for-the-badge)](https://fastkeyhub.xyz) <!-- EDIT: реальный URL сайта -->
 
 > *Если что-то сломалось — это не я. Скорее всего.* 🧑‍🚀
